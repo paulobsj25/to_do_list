@@ -1,0 +1,52 @@
+body{
+    height: 100vh;
+    background-color:black;
+    max-width: 500px;
+    margin: 100px auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: aqua;
+    text-align: center;
+    font-size: 40px;
+}
+
+input{
+    height: 40px;
+    border: 4px solid aqua;
+    outline: none;
+    background-color:darkslategray;
+    color: azure;
+    width: 70%;
+    
+}
+button{
+    border: none;
+    height: 44px;
+    background-color: blue;
+    cursor: pointer;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+
+button:hover{
+    background-color: aqua; 
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+li{
+    background-color: rgb(158, 228, 255);
+    border: 4px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
